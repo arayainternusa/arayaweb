@@ -1,0 +1,75 @@
+{
+  "campaign": "ARAYA | Ship Services | Surabaya-Gresik | DRAFT",
+  "approval": "Preparation only; owner selected Rp100,000 total for seven days; no launch approval",
+  "ads": [
+    {
+      "group": "01 Elektrikal & Otomasi Kapal",
+      "language": "ID",
+      "final_url": "https://arayainternusa.co.id/#marine-automation",
+      "headlines": [
+        "Servis Elektrikal Kapal",
+        "Perbaikan Panel Kapal",
+        "Servis PLC Kapal",
+        "Retrofit Kontrol Kapal",
+        "PT Araya Internusa",
+        "Surabaya & Gresik",
+        "Perawatan & Upgrade Kapal",
+        "Hubungi Kami via WhatsApp"
+      ],
+      "descriptions": [
+        "Perbaikan panel, PLC dan otomasi kapal untuk kebutuhan di Surabaya dan Gresik.",
+        "Perawatan, perbaikan, upgrade dan retrofit sistem elektrikal dan otomasi kapal.",
+        "Sampaikan gangguan, lokasi kapal dan kebutuhan pekerjaan kepada PT Araya Internusa."
+      ],
+      "path1": "layanan-kapal",
+      "path2": "elektrikal",
+      "status": "Paused"
+    },
+    {
+      "group": "02 Alarm & Monitoring Kapal",
+      "language": "ID",
+      "final_url": "https://arayainternusa.co.id/#marine-alarms",
+      "headlines": [
+        "Servis Alarm & AMS Kapal",
+        "Perbaikan Sensor Kapal",
+        "Monitoring Tangki & Kargo",
+        "Fire Alarm Kapal",
+        "PT Araya Internusa",
+        "Surabaya & Gresik",
+        "Retrofit Alarm & AMS Kapal",
+        "Hubungi Kami via WhatsApp"
+      ],
+      "descriptions": [
+        "Servis fire alarm, AMS, sensor serta monitoring tangki dan kargo kapal.",
+        "Perawatan, perbaikan, upgrade dan retrofit sistem alarm dan monitoring kapal.",
+        "Kirim detail sistem dan lokasi kapal untuk mendiskusikan kebutuhan pekerjaan."
+      ],
+      "path1": "layanan-kapal",
+      "path2": "alarm-ams",
+      "status": "Paused"
+    },
+    {
+      "group": "03 Kontrol Mesin & Genset Kapal",
+      "language": "ID",
+      "final_url": "https://arayainternusa.co.id/#marine-generators",
+      "headlines": [
+        "Kontrol Mesin & Genset Kapal",
+        "Sinkronisasi Genset Kapal",
+        "Load Sharing Genset Kapal",
+        "Sistem Auto Start & Stop",
+        "PT Araya Internusa",
+        "Surabaya & Gresik",
+        "Upgrade & Retrofit Kontrol",
+        "Hubungi Kami via WhatsApp"
+      ],
+      "descriptions": [
+        "Kontrol mesin dan genset kapal, sinkronisasi, load sharing serta auto start/stop.",
+        "Perawatan, perbaikan, upgrade dan retrofit sistem kontrol mesin dan genset kapal.",
+        "Sampaikan tipe controller, gangguan dan lokasi kapal untuk diskusi kebutuhan."
+      ],
+      "path1": "layanan-kapal",
+      "path2": "mesin-genset",
+      "status": "Paused"
+    }
+  ]
+}

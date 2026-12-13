@@ -1,0 +1,45 @@
+﻿Action,Customer ID,Campaign,Ad group,Keyword status,Keyword,Match Type
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,perbaikan kontrol mesin kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,perbaikan kontrol mesin kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,perbaikan kontrol genset kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,perbaikan kontrol genset kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,sinkronisasi genset kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,sinkronisasi genset kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,paralel genset kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,paralel genset kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,load sharing genset kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,load sharing genset kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,retrofit kontrol mesin kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,01 Kontrol Mesin dan Genset Kapal,Enabled,retrofit kontrol mesin kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan panel kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan panel kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan panel listrik kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan panel listrik kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,servis kelistrikan kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,servis kelistrikan kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan plc kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan plc kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan instalasi listrik kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,perbaikan instalasi listrik kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,retrofit kelistrikan kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,02 Kelistrikan dan Otomasi Kapal,Enabled,retrofit kelistrikan kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,perbaikan kontrol kemudi kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,perbaikan kontrol kemudi kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,servis kontrol kemudi kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,servis kontrol kemudi kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,perbaikan sistem kontrol kemudi kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,perbaikan sistem kontrol kemudi kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,retrofit kontrol kemudi kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,retrofit kontrol kemudi kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,perbaikan kontrol manuver kapal,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,03 Sistem Kemudi dan Manuver Kapal,Enabled,perbaikan kontrol manuver kapal,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan crane industri,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan crane industri,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,servis crane industri,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,servis crane industri,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan overhead crane,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan overhead crane,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan kontrol crane,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan kontrol crane,Phrase
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan panel crane,Exact
+Add,XXX-XXX-XXXX,ARAYA | Jasa Kapal dan Crane | Jawa | 6-12 Nov 2026,04 Perbaikan Crane Industri,Enabled,perbaikan panel crane,Phrase
