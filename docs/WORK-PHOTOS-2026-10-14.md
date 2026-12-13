@@ -2,6 +2,8 @@
 
 Historical first arrangement: superseded by [Leadership and service-photo balance](LEADERSHIP-AND-SERVICE-BALANCE-2026-10-14.md). The owner requested smaller service pictures and removal of the work gallery for now.
 
+Update on 12 November 2026. The local website uses date-free versions of the marine inspection, industrial cabinet and ship switchboard photos. Date-stamp retouching is confined to the date area, and the date-free masters retain the original decoded pixels everywhere else. The owner’s `arayaweb/picture` folder contains the originals, a six-photo `shortlist`, and a `date-free` folder for review copies.
+
 ## Owner direction and implementation
 
 The owner supplied two work photographs, asked for larger service pictures, and requested more photography than text on the landing page. The orange, charcoal and white style remains.
@@ -64,3 +66,7 @@ Both cards use `srcset`/`sizes`, explicit dimensions, asynchronous decoding and 
 - Gallery keeps Our Services selected in the main navigation.
 
 Accepted screenshots are retained outside Git in the owner's docs under `evidence/work-photos-20261014/`: desktop services/gallery, mobile services and narrow-mobile gallery. Publication status is recorded in [Progress](PROGRESS.md). Production WordPress has not been changed.
+
+## Navigation service photo, 14 November 2026
+
+The local Perbaikan Sistem Navigasi Kapal page uses `work-ship-navigation-960.webp` (960 × 720), a web copy of `picture/work-photos-clean/km-binaiya-autopilot-wiring-2015.jpg` in the local Araya photo archive. The photo shows a technician wiring the KM Binaiya autopilot and has no visible date stamp.

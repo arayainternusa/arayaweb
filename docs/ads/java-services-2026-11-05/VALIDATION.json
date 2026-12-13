@@ -1,0 +1,12 @@
+{
+  "ads": 4,
+  "ad_groups": 4,
+  "keyword_rows": 44,
+  "distinct_keyword_candidates": 22,
+  "campaign_negative_phrases": 20,
+  "crane_group_negative_phrases": 5,
+  "character_limits": "passed",
+  "local_destination_anchors": "passed",
+  "account_import_verified": false,
+  "launch_authorised": false
+}

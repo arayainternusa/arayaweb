@@ -63,5 +63,7 @@ Publication status is recorded in [Progress](PROGRESS.md). No fresh Core Web Vit
 Google Indonesia omitted Araya from the first page and AI Overview for the distributor query. The production NORIS URL returned HTTP 200, allowed indexing, used a self-referencing canonical and appeared in the sitemap. A Google `site:` check returned no result for the NORIS URL. URL Inspection is needed to establish its indexing status.
 
 The NORIS title, description and main heading now identify the page as an authorised distributor page for Indonesia. The introduction names PT Araya Internusa and NORIS Group GmbH. The homepage states the authorised distributor relationship for both NORIS and ComAp and links directly to the NORIS page. The production homepage carries the HTML tag for Search Console URL-prefix verification. After deployment, use the verified property to submit `sitemap.xml` and inspect and request indexing for `/noris/`.
+
+Search Console verified the production URL-prefix property using the homepage HTML tag. The sitemap submission succeeded. URL Inspection showed **Discovered – currently not indexed** for both `/noris/` and `/comap/`. Google accepted individual indexing requests and added both URLs to its priority crawl queue. Final indexing is pending.
 4. Decisions for the 55 legacy pages without a confirmed equivalent, followed by reviewed live activation and permanent server redirects.
 5. Fresh mobile performance/field data on the actual production site. Indonesian translations remain an optional future content decision.

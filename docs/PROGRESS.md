@@ -1,5 +1,101 @@
 # Progress and release record
 
+## Indonesian NORIS distributor wording — 18 November 2026
+
+Commit `b0d1115` uses “Distributor Resmi NORIS di Indonesia” as the Indonesian page heading and title. The opening sentence records the sole authorised appointment in the owner's approved wording. The homepage link matches the new title. Checked the desktop and mobile preview, then verified the live page title, heading, opening sentence, canonical address, and homepage link over HTTPS. [Production run](https://github.com/arayainternusa/arayaweb/actions/runs/44296877477)
+
+## Distinct layanan hero photos — 16 November 2026
+
+Commit `dedafed` replaced eight repeated hero photos on Perbaikan Kapal with distinct archive photos, including the approved KM Binaiya autopilot and KM Awu electrical-panel shots at A3 and A7. The [photo workflow](WORK-PHOTOS-2026-10-14.md#layanan-hero-photo-workflow) records how to prepare, order, and verify the lineup. Browser checks covered the selected slides on desktop and mobile. The live HTTPS check confirmed 40 distinct photos across the six photo heroes and matched all eight new WebP files to the release. [Production run](https://github.com/arayainternusa/arayaweb/actions/runs/43883928395)
+
+## Service hero photo release — 16 November 2026
+
+Commit `77924e9` updated the service hero lineups. Live slide counts are 10 for Perbaikan Kapal, 7 for Kelistrikan, 6 for Mesin, 7 for Otomasi & Monitoring, 6 for Kemudi & Manuver, and 4 for Fire Alarm. The Crane hero is text-only. Desktop and mobile Fire Alarm captures are in the workspace `artifacts` folder.
+
+The GitHub Actions build and Rumahweb deployment succeeded. The post-deployment check confirmed the exact slide order on all seven service pages and matched all 17 new WebP files over HTTPS. [Production run](https://github.com/arayainternusa/arayaweb/actions/runs/43847194497)
+
+## Navigation, steering, controls and genset keyword research — 4 November 2026
+
+Owner expanded the research to navigasi/kontrol/genset and kemudi kapal. Added 27 Indonesian candidates to the existing research plan, now 55 keywords. Surabaya + Gresik / Google / Oct 2025–Sep 2026: twelve additions show 10–100 monthly ranges, including navigation, steering, genset/generator, sistem kontrol, alarms and panels; fifteen narrower/control/retrofit terms have unreported volume. Checked all additions against rendered rows and the downloaded CSV. Joint eight-term East Java Trends data was downloaded and analysed with partial week excluded: only two complete weeks have positive interest, so no reliable city-level winner. Genset/panel Planner ranges coexist with zero Trends indices; do not treat the latter as no demand. Sampled primary educational/manufacturer search results confirm mixed intent risks. [Full findings and sources](SHIP-SYSTEM-KEYWORDS-2026-11-04.md). Research plan only; active ad package, campaign settings, website and budget unchanged; no launch or Git push.
+
+## Four Indonesian ship terms compared in Google Trends — 4 November 2026
+
+Compared perbaikan kapal, perawatan kapal, servis kapal and retrofit kapal jointly under East Java / Past year / All Categories / Web Search. Downloaded and checked 53 weekly rows; excluded the incomplete week beginning 1 November, leaving 52 complete weeks. Only two complete weeks show positive interest for perbaikan/perawatan (49/50 then 100/85); servis/retrofit are zero throughout, which does not establish zero demand. No Surabaya/Gresik regional breakdown is available in this report. The UI's 5-versus-3 average is distorted by the partial week; no strong local winner is claimed. Propose perbaikan/perawatan as main system-service wording, retrofit as a supporting specialist offer. Full findings, calculations, source and limits: [comparison](SHIP-KEYWORD-COMPARISON-2026-11-04.md). No copy, website, web campaign or budget changes and no launch. Evidence retained privately in .qa.
+
+## Indonesian-only ad preparation — 4 November 2026
+
+Owner chose Indonesian-only advertising after the keyword research. Updated the generator to exclude English ad variants and English positive-keyword candidates, retaining technical terms and exclusion negatives. Generated three paused Indonesian ads, three Indonesian group names and twenty-four paused Exact/Phrase keyword rows. Updated Indonesian copy to Perawatan/Servis, retained perbaikan/upgrade/retrofit and validated character limits. English source variants remain historical references, not import rows. Regional estimates come from the owner's Google Ads Keyword Planner research plan (Surabaya + Gresik, Google, all languages, October 2025–September 2026), not Analytics visitor queries. No web campaign edit or launch, website change, Git push or deployment.
+
+## Search wording checked against Google data — 4 November 2026
+
+Inspected live GA4 (last seven days: 9 organic sessions, 3 Surabaya active users; not joined), confirmed no Search Console link and no accessible site property in the signed-in Search Console account. Query-by-city is not supported by the GA4 Search Console query report. Reopened and extended the saved Surabaya/Gresik Keyword Planner research plan to 28 terms, verified Google/all-languages/Oct 2025–Sep 2026 scope, downloaded historical metrics and preserved the original export and screenshot privately. Both Indonesian and English broad repair/maintenance terms show 10–100 monthly ranges; ship retrofit also 10–100, retrofit kapal/narrow technical terms mostly unreported. Data does not establish an Indonesian-first advantage. Full observed rows, sources, interpretation and limitations: [Search-term evidence](SEARCH-TERM-EVIDENCE-2026-11-04.md). Research-plan changes only; no campaign edit or launch, website deployment or Git push.
+
+## Marine maintenance, repair and retrofit copy — 4 November 2026
+
+Owner clarified all three marine ad groups must offer maintenance, repair, upgrades and system retrofits. Revised all six Indonesian/English ads, including explicit service descriptions and relevant headlines. Added six system-specific retrofit/upgrade terms in Exact/Phrase forms, increasing the local keyword package from thirty to forty-two rows. Regenerated CSV/JSON using prepare_ship_ads.py; all headlines/descriptions fit the existing 30/90 character limits, and positive rows remain Paused. Corrected stale package approval wording to reflect the approved Rp100,000 total/seven-day test while retaining no launch approval. Saved source copy and package notes. Local only; no web draft edit, Git push, deployment or launch.
+
+## Ads status verified — 4 November 2026
+
+Google Ads Campaigns screen shows no enabled campaigns and one saved Search draft, `ARAYA | Ship Services | Surabaya-Gresik | DRAFT`. Local package rechecked: three groups, six ads, thirty Exact/Phrase keyword rows and ten negatives. The full package still needs upload/review; the last detailed web draft inspection had only the electrical group/Indonesian ad. Owner budget remains Rp100,000 total over seven days; provisional 28 October–3 November dates are expired and must be reset before launch. Live homepage, all three landing anchors and installed measurement runtime checked. Current Ads conversion mapping/link status still requires verification. No campaign edit/launch or Git push. [Detailed current status](ADS-PROGRESS-2026-11-04.md).
+
+## Rp100,000 total first-test budget — 27 October 2026
+
+Owner selected Rp100,000 total and seven days. Changed the unlaunched Search draft from average daily to Campaign total budget, entered 100,000 and provisional 28 October–3 November dates. Dates must be reset to actual approved launch window before publishing. This supersedes Rp25,000/day and all earlier suggestions. Campaign-total mode supports an overall campaign-cost ceiling; pacing can vary. No Publish action. Latest details recorded in the ads package README.
+
+## Lower ship-ad draft budget — 27 October 2026
+
+Owner requested lower spending than Google's automatic IDR243,987/day suggestion. Selected IDR25,000/day for the saved construction draft ([ID removed]); this amount is the agent's choice in response to the request, not an exact amount supplied by the owner. UI confirms 25,000 and updates estimated weekly cost to about IDR175,035, average CPC IDR15,912; these are volatile model forecasts, not actual charges or guaranteed performance. Per-click limit and total test exposure remain undecided. Standing no-launch instruction remains; no campaign published.
+
+## Ship-service campaign preparation — 27 October 2026
+
+Prepared the [complete three-group content package](ads/ship-services-2026-10-27/README.md): six Indonesian/English responsive ads, thirty exact/phrase keyword entries, ten negative-phrase candidates and three paused group rows. Generator validates characters/counts. Created and exited a saved Google Ads Search construction draft ([ID removed]), verified account still shows zero campaigns. Regional Presence settings and Search-only exclusions saved. Web draft currently holds one electrical group/Indonesian ad; complete three-group package remains local, not uploaded. Mandatory Contact goal selection auto-created an unverified Website conversion [ID removed]; changed to Secondary and verified persistence. No new measurement tag installed. Google-restored IDR243,987 draft budget is explicitly unapproved. Full settings, limitations and remaining steps documented in package README. No launch, Git push or website deployment in this ads-preparation turn.
+
+## Navigation/motion fixes deployed — 27 October 2026
+
+Owner authorised all reviewed fixes. Source 2ce7cccefdf777b6b73e8f562c3013a8fdbadcd1 passed main CI [40431823160](https://github.com/hakiimm8/arayaweb/actions/runs/40431823160) and automatic production [40431888641](https://github.com/hakiimm8/arayaweb/actions/runs/40431888641). Independent live HTTP checks confirm hero eyebrow removed and CSS/JS match local checked files (normalising line endings). This publishes navigation offsets, Home no-reload behaviour, slower entrances, hero-label removal and clean mobile sticky header. No ads launched. Release note is committed in docs/NAVIGATION-MOTION-RELEASE-2026-10-27.md.
+
+## Mobile contact-strip clipping — 27 October 2026
+
+The longer WhatsApp utility text wrapped on narrow screens while the sticky header retained a fixed negative top offset, leaving a clipped contact line above the logo. Hide the utility strip at widths up to 680px and set the mobile sticky top to zero. Footer WhatsApp and main contact CTA remain available. Regenerated local preview and passed static validation. Not deployed.
+
+## Remove duplicate hero company label — 27 October 2026
+
+Removed the homepage hero eyebrow “PT ARAYA INTERNUSA” and its decorative line at the owner's request. Navbar logo and main service heading remain. Regenerated the local preview; static validation passes. Local only, not deployed.
+
+## Navigation alignment and calmer motion — 27 October 2026 (local preview)
+
+Owner reported excessive spacing at anchor destinations, Home reload glitch and fast hero text. Anchor scroll padding now uses settled sticky-header height; main section scroll margins account for existing section padding to place introductory text about 44px below the header. Same-page Home/logo clicks scroll to zero without reload; modified clicks and cross-page navigation remain native. Hero/brand text entrances slowed from 280ms to 950ms, other text to 600ms, shared interaction transitions to 280ms and disclosure entrances to 350–450ms. Reduced-motion behaviour preserved.
+
+Desktop browser at 1440×900 verified About/Clients text positions around 134px against 91px header bottom and correct active links; Home reaches scrollY 0 with empty hash and Home active. Mobile 390×844 Services text at 131px against 88px header, menu closed, correct Services selection and no horizontal overflow. Viewport reset. Static checks, existing navigation tests, six experience tests, JS syntax and new Home no-reload regression test pass. Added the new test to main-push CI; no PR triggers added. Not committed or deployed; local preview remains open.
+
+## Office/contact update deployed — 27 October 2026
+
+Published source cb140da6d80ad2fb4ae0dc05994e7bfc628ee6f6. Main CI/Pages [40429774985](https://github.com/hakiimm8/arayaweb/actions/runs/40429774985) and automatic production [40429818091](https://github.com/hakiimm8/arayaweb/actions/runs/40429818091) succeeded. Independent HTTPS check confirms exact office header, nationwide marine-service sentence, removal of old number/hours and production measurement marker. Before deployment, live measurement runtime matched local and published GTM contained the expected GA4 ID/contact event. No Ads launch. Research drafts remain uncommitted locally; deployed release includes its own office/contact release note.
+
+## Header office label — 27 October 2026
+
+Changed the shared utility header to the owner's exact wording, “Surabaya & Jakarta Offices”. Nationwide service coverage remains in the service copy and metadata. Regenerated local pages and passed static validation. Not pushed or deployed.
+
+## WhatsApp as the site contact number — 27 October 2026
+
+Owner requested WhatsApp for all numbers. Replaced the shared utility landline with WhatsApp +62 813 2639 6262, removed the redundant footer landline (retaining its existing WhatsApp link), and updated Organization telephone to +6281326396262. Updated privacy copy to reflect WhatsApp/email links. Existing contact-location tracking attributes remain. Regenerated all local pages; static validation and six experience tests pass; no old landline or tel: links remain in generated HTML. Local only, not pushed or deployed.
+
+## Remove published business hours — 27 October 2026
+
+Removed Mon–Sat opening hours from the shared header, footer and Organization openingHoursSpecification at the owner's request. Regenerated all local pages; static validation passes and generated HTML contains no previous hours. No replacement availability or 24/7 claim added. Local preview only; not pushed or deployed.
+
+## Nationwide ship services and office wording — 27 October 2026
+
+Owner clarified repair coverage is nationwide, with offices described as Surabaya and Jakarta. Updated local marine introduction, homepage meta/Open Graph description, marine Service schema description, About text, shared utility header and office labels. Retained the precise Taman, Sidoarjo street address and map destination; organization schema names the Surabaya office while preserving its Sidoarjo postal locality. Nationwide areaServed is unchanged. Regenerated preview HTML. Static validator, six experience checks, JS syntax and diff whitespace checks pass. Local browser at http://127.0.0.1:8774/#marine-services visibly confirms the full new sentence in the narrow layout without clipping. No push or production deployment; preview is open for owner review.
+
+## Three ship-service ad groups and copy — 26 October 2026
+
+Owner approved electrical/automation, alarms/monitoring, and engine/generator controls as three groups within one Surabaya–Gresik Search campaign. Prepared [six local ad drafts](SHIP-SERVICE-AD-COPY-2026-10-26.md): Indonesian and English variants for each group, 48 headlines and 18 descriptions, all within Google's 30/90-character limits. Added keyword candidates, cautious phrase-negative proposals and relevant existing marine anchors. Recorded the earlier saved Keyword Planner research plan and sparse forecast limitations in the [regional plan](SURABAYA-GRESIK-MARINE-SEARCH-2026-10-26.md). Copy is not uploaded; budget and launch remain unapproved. No website changes, Git push, deployment or campaign launch in this continuation.
+
+## Initial ship-service advertising area — 26 October 2026
+
+Owner selected Surabaya and Gresik because proximity to the office makes prospect visits, new clients and order fulfilment more practical. Updated the master Ads plan to make this commercial ship-service focus authoritative over the historical industrial-first proposal. Saved [regional working plan](SURABAYA-GRESIK-MARINE-SEARCH-2026-10-26.md) and [nationwide public-AIS insights](INDONESIA-AIS-INSIGHTS-2026-10-26.md). Budget/bids and launch remain unapproved; the old Rp100,000/day is a proposal only. Local documentation changes only: no Ads configuration, campaign launch, Git push or deployment.
+
 ## Short generic service descriptions — 15 October 2026
 
 Owner requested concise generic copy across every service. Replaced all 32 scope paragraphs (12 marine, 8 industrial, 12 automation/electrical) with one sentence each, 9–14 words, removing extended assessment/process explanations and model examples. All headings, IDs, service coverage and category structure remain. This supersedes the earlier SEO paragraph expansion. Desktop and 390px browser review confirms shorter copy and no horizontal overflow; screenshots saved privately under `arayaweb/docs/evidence/short-service-copy-20261015/`. Static validator, experience (6), hierarchy (4), production (5) checks and JS syntax pass. Source [eabf04e](https://github.com/hakiimm8/arayaweb/commit/eabf04e219b61b3aef319a996166b56bc3d67bc6) passed [CI/Pages 38673210472](https://github.com/hakiimm8/arayaweb/actions/runs/38673210472) and [automatic production 38673250619](https://github.com/hakiimm8/arayaweb/actions/runs/38673250619). Published browser verifies all 32 paragraphs are one sentence, 9–14 words, and confirms concise copy in all three categories with no mobile overflow. Later documentation-only pushes follow normal CI/CD; these links record the verified functional release.
@@ -255,3 +351,17 @@ Published diagram release c37c5342309f7fafbf0371aeb5672d9088c43f24 deployed succ
 Added noriNet as Noris's eighth product area: manufacturer dashboard picture, full-width vessel-to-shore architecture diagram, collection/interface/cloud flow, MQTT telemetry and VPN service explanation, selection inputs, application anchor and noriMos comparison FAQ. The shared diagram viewer now attributes the selected brand correctly. Two unchanged manufacturer WebP assets total 91,210 bytes; no owner PDF is publicly redistributed.
 
 Local checks passed in headless Edge at 1280/390/360px: finder/anchor, both images and actual dimensions, Fit/zoom/scroll, keyboard focus containment and Escape return, Close, FAQ, owner WhatsApp, no-JavaScript image fallback, ComAp source-credit regression, and no runtime/HTTP errors or horizontal overflow. Static build/check and JavaScript syntax passed. Source and historical brochure-version details are in NORINET-RESEARCH.md. Website-content commit f19cc41c7c599d42f6d2b165aa19822d1baf9594 deployed successfully in Pages run 37880869568. The same NORINET checks passed on the published site at 1280/390/360px, including both brand credits and the no-JavaScript fallback. Evidence prefix: norinet-published-.
+
+## Regional ship-service keyword comparison — 4 November 2026
+
+Completed the same 56-keyword Keyword Planner historical comparison for Indonesia, Jakarta province, Batam city and the five Indonesian Kalimantan provinces combined. Includes the new `panel kelistrikan kapal` phrase, kept distinct from `panel listrik kapal`. Verified matching October 2025–September 2026 period, Google network and keyword sets; preserved original exports and UI evidence privately under `.qa/ads-regions-2026-11-04/`.
+
+Private report and five evidence Pages saved and read back. Report details and methods: [SHIP-REGIONAL-KEYWORDS-2026-11-04.md](SHIP-REGIONAL-KEYWORDS-2026-11-04.md). Trends national/Jakarta checks are separated from Planner volume; Batam Trends selection unavailable and no combined Kalimantan Trends series claimed. Research-plan location restored to Surabaya city + Gresik Regency. No campaign, website, budget or launch changes; no commit or push.
+
+### Combined Surabaya–Gresik and broader candidates — 4 November 2026
+
+Added Surabaya city + Gresik Regency as one combined report column. Expanded discovery: 108 Indonesian keyword ideas; measured 28 new candidates across all five requested areas, using matching 84-keyword research exports (73 Indonesian-focus + 11 historic English terms). National monitoring kapal and mesin kapal are in the 1,000–10,000 monthly bucket; Surabaya–Gresik monitoring kapal is 100–1,000. Specific installation/maintenance/service phrases mostly report 10–100. Volume is not conversion evidence; monitoring can overlap position tracking. Report and source Pages updated and read back; documentation and private raw evidence saved. Research-only changes, scope restored to Surabaya + Gresik; no launch, campaign change, budget change, commit or push. See SHIP-REGIONAL-KEYWORDS-2026-11-04.md.
+
+### Genset paralleling and AE/ME follow-up — 4 November 2026
+
+Owner proposed load sharing, synchronisation, parallel gensets and AE/ME engine repair. Checked 14 additional research phrases for Surabaya city + Gresik Regency only; plan now contains 98 keywords. Load sharing genset, sinkronisasi genset, perbaikan mesin kapal and overhaul mesin kapal each report 10–100/month; paralel/pararel genset, ship-specific sync/load-sharing variants and AE/ME abbreviation repair phrases have no reported volume. Proposed three themes: electrical/panels, genset paralleling, and AE/ME repair/overhaul. Documented in GENSET-AE-ME-KEYWORDS-2026-11-04.md and revised SHIP-KEYWORD-SHORTLIST-2026-11-04.md. No campaign edits, launch, budget changes, commit or push.

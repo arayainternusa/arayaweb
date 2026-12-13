@@ -1,0 +1,53 @@
+{
+  "campaign": "ARAYA | Jasa Kapal dan Crane | Kota Jawa | DRAFT",
+  "status": "Draft; never enable automatically",
+  "budget_idr_total": 200000,
+  "duration_calendar_days": 7,
+  "dates": {"start": "2026-11-06", "end": "2026-11-12"},
+  "locations": ["Surabaya city", "Gresik Regency", "Semarang city", "Jakarta", "Cilegon city"],
+  "location_option": "Presence or interest: people in, regularly in, or interested in the targeted locations",
+  "schedule": {"days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "hours": "00:00–24:00", "time_zone": "Asia/Jakarta"},
+  "network": "Google Search only; Search Partners, Display, YouTube and AI expansion off",
+  "language": "Indonesian",
+  "bidding_proposal": {"strategy": "Maximize clicks", "max_cpc_idr": 2500, "note": "Conservative preparation choice, not measured CPC or a traffic forecast; verify account support before applying"},
+  "ads": [
+    {
+      "group": "01 Kontrol Mesin dan Genset Kapal",
+      "url": "https://arayainternusa.co.id/#marine-engines",
+      "path1": "servis-kapal", "path2": "kontrol-genset",
+      "headlines": ["Servis Kontrol Mesin & Genset", "Perbaikan Kontrol Mesin Kapal", "Sinkronisasi Genset Kapal", "Paralel & Load Sharing Genset", "Upgrade & Retrofit Kontrol", "Kontrol Mesin AE & ME", "PT Araya Internusa", "Hubungi Kami via WhatsApp"],
+      "descriptions": ["Perbaikan kontrol mesin dan genset kapal, sinkronisasi, paralel serta load sharing.", "Perawatan, perbaikan, upgrade dan retrofit sistem kontrol mesin AE/ME dan genset kapal.", "Layanan Surabaya, Gresik, Semarang, Jakarta dan Cilegon. Diskusikan kebutuhan Anda.", "Kirim tipe sistem, gangguan dan lokasi kapal melalui WhatsApp PT Araya Internusa."],
+      "keywords": ["perbaikan kontrol mesin kapal", "perbaikan kontrol genset kapal", "sinkronisasi genset kapal", "paralel genset kapal", "load sharing genset kapal", "retrofit kontrol mesin kapal"]
+    },
+    {
+      "group": "02 Kelistrikan dan Otomasi Kapal",
+      "url": "https://arayainternusa.co.id/#marine-automation",
+      "path1": "servis-kapal", "path2": "kelistrikan",
+      "headlines": ["Servis Kelistrikan Kapal", "Perbaikan Panel Listrik Kapal", "Servis PLC & Otomasi Kapal", "Upgrade Panel Kontrol Kapal", "Retrofit Kelistrikan Kapal", "Perawatan & Perbaikan Sistem", "PT Araya Internusa", "Hubungi Kami via WhatsApp"],
+      "descriptions": ["Perbaikan panel listrik, PLC dan otomasi kapal sesuai kebutuhan sistem Anda.", "Perawatan, perbaikan, upgrade dan retrofit kelistrikan serta kontrol kapal.", "Layanan Surabaya, Gresik, Semarang, Jakarta dan Cilegon. Diskusikan kebutuhan Anda.", "Kirim detail panel, gangguan dan lokasi kapal melalui WhatsApp PT Araya Internusa."],
+      "keywords": ["perbaikan panel kapal", "perbaikan panel listrik kapal", "servis kelistrikan kapal", "perbaikan plc kapal", "perbaikan instalasi listrik kapal", "retrofit kelistrikan kapal"]
+    },
+    {
+      "group": "03 Sistem Kemudi dan Manuver Kapal",
+      "url": "https://arayainternusa.co.id/#marine-propulsion",
+      "path1": "servis-kapal", "path2": "kemudi-manuver",
+      "headlines": ["Servis Sistem Kemudi Kapal", "Perbaikan Kontrol Kemudi", "Servis Kontrol Manuver Kapal", "Upgrade Sistem Kemudi Kapal", "Retrofit Kontrol Kapal", "Perawatan & Perbaikan Sistem", "PT Araya Internusa", "Hubungi Kami via WhatsApp"],
+      "descriptions": ["Perawatan dan perbaikan sistem kontrol kemudi serta manuver kapal.", "Upgrade dan retrofit kontrol kemudi, manuver, CPP serta bow thruster kapal.", "Layanan Surabaya, Gresik, Semarang, Jakarta dan Cilegon. Diskusikan kebutuhan Anda.", "Sampaikan gangguan sistem kemudi dan lokasi kapal melalui WhatsApp kami."],
+      "keywords": ["perbaikan kontrol kemudi kapal", "servis kontrol kemudi kapal", "perbaikan sistem kontrol kemudi kapal", "retrofit kontrol kemudi kapal", "perbaikan kontrol manuver kapal"]
+    },
+    {
+      "group": "04 Perbaikan Crane Industri",
+      "url": "https://arayainternusa.co.id/#industrial-cranes",
+      "path1": "servis-industri", "path2": "perbaikan-crane",
+      "headlines": ["Perbaikan Crane Industri", "Servis Overhead Crane", "Perbaikan Panel Kontrol Crane", "Perawatan Sistem Crane", "Servis Kontrol Crane Industri", "Servis Crane & Sistem Kontrol", "PT Araya Internusa", "Hubungi Kami via WhatsApp"],
+      "descriptions": ["Perawatan dan perbaikan crane industri, overhead crane serta sistem kontrolnya.", "Perbaikan crane, panel dan sistem kontrol untuk kebutuhan fasilitas industri Anda.", "Layanan Surabaya, Gresik, Semarang, Jakarta dan Cilegon. Diskusikan kebutuhan Anda.", "Kirim tipe crane, gangguan dan lokasi fasilitas melalui WhatsApp PT Araya Internusa."],
+      "keywords": ["perbaikan crane industri", "servis crane industri", "perbaikan overhead crane", "perbaikan kontrol crane", "perbaikan panel crane"]
+    }
+  ],
+  "negative_phrases": ["tiket kapal", "jadwal kapal", "harga tiket", "lowongan", "loker", "sekolah pelayaran", "sewa kapal", "kapal wisata", "jual kapal", "sewa crane", "rental crane", "jual crane", "harga crane", "tutorial", "contoh soal", "makalah", "skripsi", "mainan", "tracking kapal", "posisi kapal"],
+  "crane_group_negative_phrases": ["crane kapal", "deck crane", "derek kapal", "ship crane", "marine crane"],
+  "excluded_ad_themes": ["Broad alarms", "AMS and sensors", "Mechanical AE/ME overhaul", "Ship cranes", "Battery chargers"],
+  "launch_authorised": false,
+  "account_import_verified": false,
+  "evidence_note": "Owner-approved service scope and private project review support copy; keyword volume for all new cities and industrial crane terms has not been freshly measured. Do not infer demand, completed jobs or expected leads from folder counts."
+}

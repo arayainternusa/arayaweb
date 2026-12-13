@@ -24,4 +24,12 @@ The owner approved transferring the public repository from `hakiimm8/arayaweb` t
 
 Local preview build/check passed, along with five production packaging/isolation tests, six release-candidate tests and consent/contact measurement tests. The new preview hostname is explicitly covered by measurement isolation.
 
-Post-transfer check/deployment run IDs and live verification will be recorded after the new main build completes. The existing production release is independent of repository ownership and remains hosted on Rumahweb. Current runs are available at https://github.com/at-control/arayaweb/actions.
+Post-transfer source commit: `ea916adf6c5cbf9b7397a58d50dfc24dbbb6fadf`.
+
+- [Check website and publish preview — 40772622431](https://github.com/at-control/arayaweb/actions/runs/40772622431): success, triggered by the main push. Full checks, production packaging and Pages publishing passed.
+- [Deploy production on Rumahweb — 40772743013](https://github.com/at-control/arayaweb/actions/runs/40772743013): success, automatically triggered by the successful build. Exact-package validation, pinned SSH transfer, activation and HTTPS/rollback checks passed.
+- Independent HTTPS requests returned 200 and matched the locally generated production files (normalised line endings) for homepage, Noris, ComAp, site.css, site.js and measurement.js.
+- New preview URL returned 200 with the new canonical URL and `noindex, nofollow`.
+- Non-blocking runner annotations: older action versions use Node 20 metadata (GitHub ran them on Node 24), and ubuntu-latest migration notice. Both workflows passed; action-version maintenance is separate from this ownership change.
+
+The transfer changes and initial verification notes are committed and pushed. This final run-evidence update is retained locally with the existing unpublished research/progress notes; another push is unnecessary to validate the already successful deployment. No Ads campaign was launched.

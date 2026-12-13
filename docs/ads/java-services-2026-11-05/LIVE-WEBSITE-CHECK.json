@@ -1,0 +1,31 @@
+{
+  "checked_at_wib": "2026-11-05T10:10:54+07:00",
+  "homepage_status": 200,
+  "anchors": {
+    "marine-engines": 1,
+    "marine-generators": 1,
+    "marine-automation": 1,
+    "marine-propulsion": 1,
+    "industrial-cranes": 1
+  },
+  "assets": {
+    "./assets/site.js?v=10c420f9b8": {
+      "http_status": 200,
+      "contact_event_present": false,
+      "consent_present": false,
+      "gtm_present": false,
+      "ga4_present": false,
+      "anchor_reveal_present": true
+    },
+    "./assets/measurement.js?v=667ec980f7": {
+      "http_status": 200,
+      "contact_event_present": true,
+      "consent_present": true,
+      "gtm_present": true,
+      "ga4_present": true,
+      "anchor_reveal_present": false
+    }
+  },
+  "event_delivery_verified": false,
+  "note": "Read-only HTTP inspection verifies installation, not GA4 receipt, conversion mapping, or completed enquiries."
+}
