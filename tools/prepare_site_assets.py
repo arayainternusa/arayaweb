@@ -28,7 +28,10 @@ CLIENT_LOGOS = {
     "client-samudera-indonesia.webp": (WIKIMEDIA + "id/1/14/Logo_Samudera_Indonesia_PT.png", False),
     "client-usda-seroja-jaya.webp": (UPLOADS + "usda2.png", True),
     "client-armada-cakrawala-esa.webp": (UPLOADS + "PT-armada-cakrawala-esa.png", True),
+    "client-akr-corporindo.webp": (WIKIMEDIA + "commons/a/a7/Logo_AKR_Corporindo.png", False),
 }
+# client-harita-shipping.webp has no downloadable source: it is cropped from the owner-supplied
+# screenshot of the @haritashipping Instagram avatar (see docs/CONTENT-SOURCES.md). Do not refetch.
 LOGO_HEIGHT = 160
 # Owner photos carry a camera date stamp in the bottom 60px; the web variants crop it away.
 RESPONSIVE = {"ship.webp": (800, 1400), "control-room.webp": (800, 1400)}

@@ -126,7 +126,7 @@ Unchanged manufacturer images, credited and locally hosted with lazy loading, in
 
 The owner asked the site to show what Araya does and who it works for, rather than per-project case studies, and to make clear that Araya is not limited to its brand partners. All content below comes from the owner's live website (read 9 October 2026). It supersedes the earlier note that no client names, equipment brands or guarantees were added. Confirm it with the owner before production.
 
-- **Client logos:** seven clients chosen by the owner, shown in an animated strip.
+- **Client logos:** nine clients chosen by the owner (Harita Shipping and AKR Corporindo added 15 December 2026), shown in an animated strip.
 
   | Client | Source | Format |
   | --- | --- | --- |
@@ -137,6 +137,8 @@ The owner asked the site to show what Araya does and who it works for, rather th
   | PT Samudera Indonesia Tbk | Indonesian Wikipedia, [Logo Samudera Indonesia PT.png](https://id.wikipedia.org/wiki/Berkas:Logo_Samudera_Indonesia_PT.png) (11048px source) | WebP |
   | PT USDA Seroja Jaya | Owner's live-site upload `usda2.png` (no official site found) | WebP |
   | PT Armada Cakrawala Esa | Owner's live-site upload `PT-armada-cakrawala-esa.png`, only 180×53 (no official site found) | WebP |
+  | Harita Shipping (added 15 December 2026) | Owner-supplied screenshot of the [@haritashipping](https://www.instagram.com/haritashipping/) Instagram avatar, cropped from about 230px. No website or vector file found; Instagram serves only a 150px avatar. Shown as an emblem. | WebP, 184×191 |
+  | PT AKR Corporindo Tbk (added 15 December 2026) | Wikimedia Commons, [Logo AKR Corporindo.png](https://commons.wikimedia.org/wiki/File:Logo_AKR_Corporindo.png) (public domain, credited to AKR), 1920px source. akr.co.id blocks automated access. Shown as an emblem. | WebP |
 
   `tools/prepare_site_assets.py` trims each logo, resizes it to 160px high and removes white backgrounds from the two live-site uploads. Logos are not redrawn or recoloured. They are trademarks of their owners, shown to identify clients. Obtain official vector files for USDA Seroja Jaya and Armada Cakrawala Esa from those clients, and confirm permission to display all seven logos before production. The old PELNI flag logo and the earlier live-site PELNI, Pelindo, Pertamina and TNI uploads are no longer used.
 - **Equipment brands** (live [marine](https://arayainternusa.co.id/araya/services/marine/), [industrial](https://arayainternusa.co.id/araya/services/industrial/) and [automation](https://arayainternusa.co.id/araya/services/automation/) pages): listed as equipment Araya works on, with a trademark note that they do not imply partnerships. Only Noris and ComAp are presented as distribution partners.

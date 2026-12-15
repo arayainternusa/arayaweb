@@ -1,5 +1,39 @@
 # Progress and release record
 
+## Current status — synced 15 December 2026
+
+Production at https://arayainternusa.co.id/ serves `b0d1115` (18 November 2026). Every main push from `e0992aa` to `b0d1115` passed **Check website and publish preview** and **Deploy production on Rumahweb**. On 15 December, live checks returned HTTP 200 for `/`, `/noris/id/`, `/perbaikan-kapal/`, `/instalasi-fire-alarm/` and `/privacy/`. The old `/perbaikan-kapal-surabaya-gresik/` URL returns a 301 to `/perbaikan-kapal/`, and `/araya/project2/` returns 410. The Indonesian NORIS page shows the 18 November appointment sentence. There have been no commits since 18 November.
+
+Local change, not yet pushed (15 December): Harita Shipping and PT AKR Corporindo Tbk added to the client strip as emblem logos, bringing the total to nine clients. Logo sources are in [Content sources](CONTENT-SOURCES.md). The build, static check and all Python and Node test suites pass. Browser review shows both logos loaded in the strip.
+
+Open items:
+
+- Search Console: request indexing for `/noris/`, `/noris/id/`, `/comap/id/` and the Indonesian service pages. This record does not show it as done.
+- The `/araya/project2/` temporary removal request was still processing on 11 November. Its outcome is not recorded.
+- No Google Ads campaign has launched. The owner approved measurement only. See [GOOGLE_ADS_PLAN.md](../GOOGLE_ADS_PLAN.md).
+- No production Lighthouse or ranking remeasurement has been done since launch.
+
+## Release log since 15 October
+
+| Date | Commit | Change | CI / production run |
+| --- | --- | --- | --- |
+| 18 Nov | `b0d1115` | Indonesian NORIS guide: shared appointment sentence (*satu-satunya distributor resmi produk NORIS di Indonesia*), a shorter heading and a procurement-focused intro. | [44296751567](https://github.com/arayainternusa/arayaweb/actions/runs/44296751567) / [44296877477](https://github.com/arayainternusa/arayaweb/actions/runs/44296877477) |
+| 16 Nov | `dedafed` | Distinct photos across all service heroes, giving 40 unique shots. A test rejects duplicate SHA-256 files. The workflow is in [Work photos](WORK-PHOTOS-2026-10-14.md). | [43883797103](https://github.com/arayainternusa/arayaweb/actions/runs/43883797103) / [43883928395](https://github.com/arayainternusa/arayaweb/actions/runs/43883928395) |
+| 16 Nov | `77924e9` | Updated hero photo lineups, with 11 new project photos for fire alarm, manoeuvring, engines and monitoring. | [43847113019](https://github.com/arayainternusa/arayaweb/actions/runs/43847113019) / [43847194497](https://github.com/arayainternusa/arayaweb/actions/runs/43847194497) |
+| 14 Nov | `4a9b547` | Photo sliders on service pages and consistent service links. | [43586907635](https://github.com/arayainternusa/arayaweb/actions/runs/43586907635) / [43586944229](https://github.com/arayainternusa/arayaweb/actions/runs/43586944229) |
+| 13 Nov | `5117f39` | Ship repair moved to the nationwide `/perbaikan-kapal/`, with a 301 from the old Surabaya–Gresik URL. Marine scope cards link to the Indonesian service pages. | [43335960009](https://github.com/arayainternusa/arayaweb/actions/runs/43335960009) / [43336032442](https://github.com/arayainternusa/arayaweb/actions/runs/43336032442) |
+| 12 Nov | `1212590` | Indonesian service pages: fire alarm, ship repair, electrical, engine, steering/manoeuvring, crane, and control/monitoring retrofit. Project photos cleaned of visible camera dates. | [43154940666](https://github.com/arayainternusa/arayaweb/actions/runs/43154940666) / [43154992306](https://github.com/arayainternusa/arayaweb/actions/runs/43154992306) |
+| 11 Nov | `265d100` | Araya described as the sole authorised NORIS distributor in Indonesia. | [43026404216](https://github.com/arayainternusa/arayaweb/actions/runs/43026404216) / [43026476803](https://github.com/arayainternusa/arayaweb/actions/runs/43026476803) |
+| 11 Nov | `b43b400` | Bahasa Indonesia guides at `/noris/id/` and `/comap/id/` with hreflang, plus the noriStar bridge panel photo. See [Bilingual brand SEO](BILINGUAL-BRAND-SEO-2026-11-11.md). | [43008013879](https://github.com/arayainternusa/arayaweb/actions/runs/43008013879) / [43008071663](https://github.com/arayainternusa/arayaweb/actions/runs/43008071663) |
+| 11 Nov | `6e4f9b3` | NORIS distributor title, description and H1. Google Search Console verification tag added. See [SEO improvements](SEO-IMPROVEMENTS-2026-10-15.md). | [42951816010](https://github.com/arayainternusa/arayaweb/actions/runs/42951816010) / [42951865772](https://github.com/arayainternusa/arayaweb/actions/runs/42951865772) |
+| 30 Oct | `bc92220` | GitHub organisation renamed to `arayainternusa`. See [Organisation rename](GITHUB-ORGANIZATION-RENAME-2026-10-30.md). | [41009366057](https://github.com/arayainternusa/arayaweb/actions/runs/41009366057) / [41009440655](https://github.com/arayainternusa/arayaweb/actions/runs/41009440655) |
+| 29 Oct | `ea916ad` | Repository transferred to the organisation, with preview and deploy references updated. See [Repository transfer](REPOSITORY-TRANSFER-2026-10-29.md). | [40772622431](https://github.com/arayainternusa/arayaweb/actions/runs/40772622431) / [40772743013](https://github.com/arayainternusa/arayaweb/actions/runs/40772743013) |
+| 27 Oct | `2ce7ccc` | Smoother anchor and hero motion, Home without a reload, and a cleaner mobile header. See [Navigation and motion](NAVIGATION-MOTION-RELEASE-2026-10-27.md). | [40431823160](https://github.com/arayainternusa/arayaweb/actions/runs/40431823160) / [40431888641](https://github.com/arayainternusa/arayaweb/actions/runs/40431888641) |
+| 27 Oct | `cb140da` | Nationwide coverage wording, Surabaya & Jakarta offices, and WhatsApp as the main number. See [Office and contact](OFFICE-CONTACT-RELEASE-2026-10-27.md). | [40429774985](https://github.com/arayainternusa/arayaweb/actions/runs/40429774985) / [40429818091](https://github.com/arayainternusa/arayaweb/actions/runs/40429818091) |
+| 23 Oct | `e0992aa`, `15fd520` | Consent banner, GTM/GA4 loaded only after consent, contact_click measurement, and the `/privacy/` page. See [Consent tracking](CONSENT-TRACKING-2026-10-23.md). | [39880644654](https://github.com/arayainternusa/arayaweb/actions/runs/39880644654) / [39880685917](https://github.com/arayainternusa/arayaweb/actions/runs/39880685917); docs [39882054084](https://github.com/arayainternusa/arayaweb/actions/runs/39882054084) |
+
+Detailed checks for each release are in the linked dated notes. Entries below this point are the earlier record and keep their original `hakiimm8` links.
+
 ## Short generic service descriptions — 15 October 2026
 
 Owner requested concise generic copy across every service. Replaced all 32 scope paragraphs (12 marine, 8 industrial, 12 automation/electrical) with one sentence each, 9–14 words, removing extended assessment/process explanations and model examples. All headings, IDs, service coverage and category structure remain. This supersedes the earlier SEO paragraph expansion. Desktop and 390px browser review confirms shorter copy and no horizontal overflow; screenshots saved privately under `arayaweb/docs/evidence/short-service-copy-20261015/`. Static validator, experience (6), hierarchy (4), production (5) checks and JS syntax pass. Source [eabf04e](https://github.com/hakiimm8/arayaweb/commit/eabf04e219b61b3aef319a996166b56bc3d67bc6) passed [CI/Pages 38673210472](https://github.com/hakiimm8/arayaweb/actions/runs/38673210472) and [automatic production 38673250619](https://github.com/hakiimm8/arayaweb/actions/runs/38673250619). Published browser verifies all 32 paragraphs are one sentence, 9–14 words, and confirms concise copy in all three categories with no mobile overflow. Later documentation-only pushes follow normal CI/CD; these links record the verified functional release.
@@ -201,6 +235,8 @@ Local evidence is retained as `brand-guides-published-{noris,comap}-{1280,390}.p
 Latest navigation screenshots use `brand-dropdown-published-{1280,1024,390}.png`. The owner selected Brand Partners for future expansion; Noris and ComAp remain individual entries and dedicated pages. Native details/summary supplies the dropdown, with scripted closing/focus behaviour. JavaScript URLs now include a content hash as well as CSS URLs. Follow [Brand maintenance](BRAND-MAINTENANCE.md) to add a future partner; homepage featured cards are maintained separately.
 
 ## Evidence limits and open work
+
+*Historical, written before the 15 October production launch. Current open items are under **Current status** at the top of this file.*
 
 - Original production Lighthouse lab baseline: performance mobile 37/desktop 76; SEO 83 on both. Raw reports were not retained. No new production speed or ranking measurement is claimed.
 - Static preview checks do not validate WordPress/Elementor editing, PHP/database behaviour, mail delivery, calling, production hosting or every browser/viewport.
