@@ -180,7 +180,7 @@ def home():
     service_sections = ''.join(service_details(key, service) for key, service in SERVICES.items())
     leadership = ''.join(f'<figure class="leadership-card"><img src="./assets/images/{person["image"]}-720.webp" srcset="{srcset(((person["image"] + "-400.webp", 400), (person["image"] + "-720.webp", 720)))}" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) calc((100vw - 116px) / 3), 341px" alt="{escape(person["name"], quote=True)}" width="720" height="{person["height"]}" loading="lazy" fetchpriority="low" decoding="async"><figcaption><h3>{escape(person["name"])}</h3><p>{escape(person["role"])}</p></figcaption></figure>' for person in LEADERSHIP)
     # Not lazy-loaded: logos clipped sideways inside the scrolling strip would never load.
-    clients = ''.join(f'<li><img{' class="is-emblem"' if c.get("emblem") else ''} src="./assets/images/{c["logo"]}" alt="{escape(c["name"], quote=True)}" width="{c["width"]}" height="{c["height"]}" fetchpriority="low" decoding="async"></li>' for c in CLIENTS)
+    clients = ''.join(f'<li><img{' class="is-emblem"' if c.get("emblem") else ''} src="./assets/images/{c["logo"]}" alt="{escape(c["name"], quote=True)}" width="{c["width"]}" height="{c["height"]}" fetchpriority="low" decoding="async">{f'<span class="client-caption">{escape(c["caption"])}</span>' if c.get("caption") else ''}</li>' for c in CLIENTS)
     groups = ''.join(f'<div><h4>{escape(title)}</h4><p>{escape(" · ".join(brands))}</p></div>' for title, brands in BRAND_GROUPS)
     return f'''
 <section class="hero" aria-labelledby="hero-heading">

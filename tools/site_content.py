@@ -8,7 +8,7 @@ CLIENTS = [
     # Ordered by company size, largest first (owner request, 15 December 2026).
     {'name': 'Pertamina', 'logo': 'client-pertamina.svg', 'width': 1097, 'height': 255},
     {'name': 'Wilmar', 'logo': 'client-wilmar.svg', 'width': 187, 'height': 60},
-    {'name': 'TNI Angkatan Laut (Indonesian Navy)', 'logo': 'client-tni-al.webp', 'width': 141, 'height': 160, 'emblem': True},
+    {'name': 'TNI Angkatan Laut', 'caption': 'Indonesian Navy', 'logo': 'client-tni-al.webp', 'width': 141, 'height': 160, 'emblem': True},
     {'name': 'Pelindo', 'logo': 'client-pelindo.webp', 'width': 774, 'height': 160},
     {'name': 'PT AKR Corporindo Tbk', 'logo': 'client-akr-corporindo.webp', 'width': 162, 'height': 160, 'emblem': True},
     {'name': 'PT Samudera Indonesia Tbk', 'logo': 'client-samudera-indonesia.webp', 'width': 1040, 'height': 160},

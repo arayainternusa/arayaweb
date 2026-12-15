@@ -6,7 +6,9 @@ Production at https://arayainternusa.co.id/ serves `b0d1115` (18 November 2026).
 
 Released 15 December (`c09adb1`): Harita Shipping and PT AKR Corporindo Tbk added to the client strip, and clients ordered by company size, largest first.
 
-Local change, not yet pushed (16 December): client PT USDA Seroja Jaya is now shown with the Wilmar logo (it is a Wilmar group company; owner chose the more familiar name), placed 2nd after Pertamina. Wilmar FY2024 revenue was US$67.4 billion. Source in [Content sources](CONTENT-SOURCES.md).
+Released 16 December (`7633ebb`): client PT USDA Seroja Jaya is now shown with the Wilmar logo (it is a Wilmar group company; owner chose the more familiar name), placed 2nd after Pertamina. Wilmar FY2024 revenue was US$67.4 billion. Source in [Content sources](CONTENT-SOURCES.md).
+
+Local change, not yet pushed (16 December): the TNI Angkatan Laut emblem now has a small "Indonesian Navy" caption under it, so visitors who do not recognise the emblem can read who it is (owner request).
 
 Open items:
 
