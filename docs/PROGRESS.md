@@ -4,7 +4,9 @@
 
 Production at https://arayainternusa.co.id/ serves `b0d1115` (18 November 2026). Every main push from `e0992aa` to `b0d1115` passed **Check website and publish preview** and **Deploy production on Rumahweb**. On 15 December, live checks returned HTTP 200 for `/`, `/noris/id/`, `/perbaikan-kapal/`, `/instalasi-fire-alarm/` and `/privacy/`. The old `/perbaikan-kapal-surabaya-gresik/` URL returns a 301 to `/perbaikan-kapal/`, and `/araya/project2/` returns 410. The Indonesian NORIS page shows the 18 November appointment sentence. There have been no commits since 18 November.
 
-Local change, not yet pushed (15 December): Harita Shipping and PT AKR Corporindo Tbk added to the client strip as emblem logos, bringing the total to nine clients. Logo sources are in [Content sources](CONTENT-SOURCES.md). The build, static check and all Python and Node test suites pass. Browser review shows both logos loaded in the strip.
+Released 15 December (`c09adb1`): Harita Shipping and PT AKR Corporindo Tbk added to the client strip, and clients ordered by company size, largest first.
+
+Local change, not yet pushed (16 December): client PT USDA Seroja Jaya is now shown with the Wilmar logo (it is a Wilmar group company; owner chose the more familiar name), placed 2nd after Pertamina. Wilmar FY2024 revenue was US$67.4 billion. Source in [Content sources](CONTENT-SOURCES.md).
 
 Open items:
 

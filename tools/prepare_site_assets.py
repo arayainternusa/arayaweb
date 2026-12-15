@@ -26,7 +26,8 @@ CLIENT_LOGOS = {
     "client-pelindo.webp": (WIKIMEDIA + "commons/6/69/Logo_Baru_Pelindo_%282021%29.png", False),
     "client-tni-al.webp": (WIKIMEDIA + "commons/thumb/7/79/Insignia_of_the_Indonesian_Navy.svg/330px-Insignia_of_the_Indonesian_Navy.svg.png", False),
     "client-samudera-indonesia.webp": (WIKIMEDIA + "id/1/14/Logo_Samudera_Indonesia_PT.png", False),
-    "client-usda-seroja-jaya.webp": (UPLOADS + "usda2.png", True),
+    # Wilmar is shown for client PT USDA Seroja Jaya, a Wilmar group company (owner decision, 16 December 2026).
+    "client-wilmar.svg": (WIKIMEDIA + "commons/6/6c/Wilmar_International_Logo.svg", False),
     "client-armada-cakrawala-esa.webp": (UPLOADS + "PT-armada-cakrawala-esa.png", True),
     "client-akr-corporindo.webp": (WIKIMEDIA + "commons/a/a7/Logo_AKR_Corporindo.png", False),
 }
